@@ -95,6 +95,16 @@
       "year": 2027
     },
     {
+      "day_label": "Sat 9 Jan",
+      "time_label": "16:00",
+      "home": "Chelsea",
+      "away": "Man Utd",
+      "competition": "FA Cup",
+      "status": "SCHEDULED",
+      "month": 1,
+      "year": 2027
+    },
+    {
       "day_label": "Sat 16 Jan",
       "time_label": "18:30",
       "home": "Villa",
